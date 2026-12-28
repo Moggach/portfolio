@@ -7,6 +7,41 @@
     <description>I am writing about my experiences as a naval navel-gazer.</description>
     <language>en</language>
     <item>
+      <title>2026 - year in review</title>
+      <link>https://example.com/2026-year-in-review/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;As we come to the end of 2026 I&#39;m looking back on what I&#39;ve learnt in a year of big changes in software development. It has likewise been a period of rapid learning for me, both in technical skills and in learning to be part of a successful software delivery team. This post explores some of the things I&#39;ve been working on and learning this year as well as what I&#39;m hoping for in 2027.&lt;/p&gt;
+&lt;img src=&quot;https://images.unsplash.com/photo-1758844899473-c7e6153e31cc?fm=jpg&amp;q=60&amp;w=3000&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D&quot; alt=&quot;Metallic 3D numbers spelling out 2026&quot; /&gt;
+&lt;p&gt;Photo by &lt;a href=&quot;https://unsplash.com/@boliviainteligente?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText&quot;&gt;BoliviaInteligente&lt;/a&gt; on &lt;a href=&quot;https://unsplash.com/photos/metallic-3d-numbers-spelling-out-2026-tzIZZU395rk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText&quot;&gt;Unsplash&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Domestic abuse services mapped - updates&lt;/h2&gt;
+&lt;p&gt;I have made multiple updates to my &lt;a href=&quot;https://domesticabuseservices.uk/&quot;&gt;domestic abuse services mapping website&lt;/a&gt; which break down into three themes:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;I migrated the database from Airtable to a PostgreSQL database hosted on Render. This was primarily because I was consistently exceeding the API call limits of Airtable&#39;s free plan.&lt;/li&gt;
+&lt;li&gt;I did some code clean up, made some security updates and added tests.&lt;/li&gt;
+&lt;li&gt;I made some accessibility fixes and improved the safe-exit feature and the safety notice.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;AI tools for coding&lt;/h2&gt;
+&lt;p&gt;AI tools like Claude have continued to transform software development this year. No-one really knows what the end result of this will be, but it seems like the skill of software development might be moving from the syntax level to systems design and the orchestration of coding agents. I am focussing on keeping my syntax skills sharp with tools like &lt;a href=&quot;https://www.executeprogram.com/courses&quot;&gt;Execute Programme&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;AWS Cloud development&lt;/h2&gt;
+&lt;p&gt;I have been working with, and learning a lot about, AWS Cloud development this year. I have been using the following AWS services (and more):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;CodePipeline for continuous delivery&lt;/li&gt;
+&lt;li&gt;AppConfig for feature flags&lt;/li&gt;
+&lt;li&gt;CloudFormation for infrastructure as code&lt;/li&gt;
+&lt;li&gt;CloudWatch for metrics and observability&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;These have helped me ship changes faster and with more confidence, and to consider the whole software delivery lifecycle: building, releasing, configuring and monitoring code in production.&lt;/p&gt;
+&lt;h2&gt;Code quality&lt;/h2&gt;
+&lt;p&gt;I have tried to make the shift this year from being satisfied with code that meets the functional requirements to trying to make it the best it can be. This means I am thinking about how easy the code will be to read, maintain, extend and test. I try to follow the boy scout rule, which means always leaving the code you touch a little cleaner than you found it.&lt;/p&gt;
+&lt;h2&gt;What I&#39;m hoping for in 2027&lt;/h2&gt;
+&lt;p&gt;This year I feel that I have matured a lot in my skills and my approach, and I&#39;m grateful for the opportunities to learn from the senior developers at my company and the people who put great content online. In 2027 I&#39;m going to try to continue to learn and develop my craft while laying the groundwork for becoming a senior developer.&lt;/p&gt;
+&lt;/article&gt;
+</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Boaty McBoatFace</dc:creator>
+      <guid>https://example.com/2026-year-in-review/</guid>
+    </item>
+    <item>
       <title>What I&#39;ve learnt working with event-driven architecture</title>
       <link>https://example.com/what-ive-learnt-working-with-event-driven-architecture/</link>
       <description>&lt;article&gt;
